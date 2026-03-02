@@ -127,7 +127,9 @@
               "commands/overview",
               "commands/populate-collection",
               "commands/cleanup-orphaned-photos",
-              "commands/setup-beat-schedule"
+              "commands/setup-beat-schedule",
+              "commands/fetch-home-kits",
+              "commands/migrate-photos-to-remote"
             ]
           }
         ]
